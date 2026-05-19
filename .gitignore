@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local runtime data
+config.json
+usage.sqlite
+usage.sqlite-*
+*.db
+*.log
+
+# macOS
+.DS_Store
+._*
